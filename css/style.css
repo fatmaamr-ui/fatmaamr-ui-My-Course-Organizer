@@ -1,0 +1,349 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+nav .all {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+nav .list ul {
+    /* border: 2px solid #1b173e; */
+    /* border-radius:20px; */
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    font-family: "BJ Cree", serif;
+    margin-right: 40px;
+
+
+}
+
+nav .all li a {
+    margin-left: 10px;
+    color: #1b173e;
+    font-size: 25px;
+    font-weight: 600;
+    background-color: rgba(255, 255, 255, 0.6);
+    font-family: "BJ Cree", serif;
+    text-decoration: none;
+
+}
+
+nav .all li a:hover {
+    color: darkblue;
+    box-shadow: 1px 2px 3px 1px #1b173e;
+}
+
+nav .list ul li a {
+    margin-right: 30px;
+    text-decoration: none;
+    color: #1b173e;
+    font-size: 25px;
+    font-weight: 600;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+nav .list ul li a:hover {
+    color: darkblue;
+    box-shadow: 1px 2px 3px 1px #1b173e;
+    scale: 1.05;
+}
+
+
+body.home {
+    height: 100vh;
+    background-image: url(../images/home.jpg);
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    background-size: 100% 100%;
+    ;
+    background-position: center;
+    /* background-attachment: fixed; */
+
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 50px;
+}
+
+.main-content {
+    background-color: rgba(255, 255, 255, 0.6);
+    margin: 10px auto;
+    padding: 30px;
+    width: 80%;
+    max-width: 900px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    color: #1b173e;
+    transition-duration: 1s;
+
+
+}
+
+.main-content h1 {
+    font-family: "BJ Cree", serif;
+    font-weight: 700;
+    font-style: normal;
+    margin-bottom: 20px;
+}
+
+.main-content h4 {
+    font-size: 24px;
+    font-family: "Playwrite" IE, cursive;
+    font-optical-sizing: auto;
+    /* color:darkslateblue; */
+    margin-bottom: 20px;
+
+
+}
+
+.main-content p {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.main-content:hover {
+    background-color: #1b173e;
+    color: white;
+}
+
+footer {
+    width: 100%;
+    height: 40px;
+    background-color: #1b173e;
+    color: white;
+    text-align: center;
+    padding: 5px 0px;
+    font-size: 20px;
+    letter-spacing: 2px;
+
+}
+
+footer span {
+    color: palegoldenrod;
+}
+
+body.cour {
+    height: 100vh;
+    background-image: url(../images/home.jpg);
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    background-size: 100% 100%;
+    ;
+    background-position: center;
+
+}
+
+.contant {
+    
+    background-color: transparent;
+    padding: 30px;
+    border-radius: 20px;
+    margin: 0px auto;
+    max-width: 90%;
+    box-shadow: -5px 10px 10px #1b173e;
+}
+
+h2 {
+    text-align: center;
+    font-family: sans-serif;
+    color: #1b173e;
+   
+
+
+}
+
+table {
+
+    width: 700px;
+    
+
+}
+
+th {
+    background-color: white;
+    color: #1b173e;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+td {
+    font-size: 15px;
+    font-family: Tahoma;
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    background-color: #1b173e;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+
+}
+
+tr:hover td {
+    background-color: transparent;
+    color: #1b173e;
+}
+
+body.formm {
+    flex: 1;
+    height: 140vh;
+    background-image: url(../images/home.jpg);
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    background-size: 100% 100%;
+    ;
+    background-position: center;
+
+}
+
+body.formm h2 {
+    margin-top: 50px;
+}
+
+.form {
+    /* text-align: center; */
+    box-shadow: 7px 10px 5px 10px #1b173e;
+    width: 800px;
+    margin: auto;
+    height: 400px;
+}
+
+.form input {
+    width: 500px;
+    height: 40px;
+    margin: 5px 5px;
+    border-radius: 5px;
+    border: none;
+
+}
+
+.form label {
+    text-align-last: left;
+    font-size: 25px;
+    border: white solid 2px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    padding: 5px;
+    color: white;
+    background-color: #1b173e;
+    box-shadow: 5px 5px 5px 5px #1b173e;
+
+}
+
+.form select {
+    width: 150px;
+    margin: 10px 0px;
+    height: 30px;
+}
+
+.form textarea {
+    width: 90%;
+    height: 70px;
+    resize: none;
+    margin-left: 5px;
+    margin:21px 5px ;
+}
+
+button {
+    display: block;
+    width: 100%;
+    background-color: #1a1a2e;
+    color: white;
+}
+
+button:hover {
+    background-color: white;
+    color: #1b173e;
+}
+
+.containerr h2 {
+    padding: 40px 0px;
+    text-align: center;
+    margin-bottom:20px;
+    font-family: serif;
+    font-size: 30px;
+    color: #1b173e;
+}
+
+.containerr {
+    margin-top: -120px;
+
+}
+
+body.cont {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../images/home.jpg);
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    background-size: 100% 100%;
+    ;
+    background-position: center;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column
+}
+body.cont header{
+    width:100%;
+    height:20%;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.contact .info i {
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+    color: white;
+    background-color: #1b173e;
+    margin-bottom: 20px;
+    text-align: center;
+    transition-duration: 1s;
+
+}
+
+.contact .info i:hover {
+    background-color: white;
+    color: #1a1a2e;
+}
+
+.contact .info a {
+    display: block;
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-weight: 500;
+    transition-duration: 1s;
+}
+.contact .info a:hover{
+    color: white;
+    background-color: #1b173e;
+}
